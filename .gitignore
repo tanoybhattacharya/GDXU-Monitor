@@ -1,0 +1,6 @@
+venv/
+.env
+reports/*.xlsx
+reports/*.png
+__pycache__/
+*.pyc

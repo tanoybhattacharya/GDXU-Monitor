@@ -1,0 +1,24 @@
+# requirements.txt
+
+# Data Collection and Analysis
+yfinance>=1.7.0
+
+# Data Visualization (Optional, but useful)
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# News and Analyst Reports (Optional, but useful)
+newsapi-python==0.2.7
+
+# Excel (Optional, but useful)
+openpyxl>=3.1.5
+
+# Technical Indicators
+ta>=0.11.0
+
+# Environment Config
+python-dotenv>=1.0.0
+
+# Other Tools (Optional, but useful)
+pandas>=2.2.0
+numpy>=1.26.0
